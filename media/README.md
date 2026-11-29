@@ -1,18 +1,18 @@
 # media/
 
-`index.html` uses these exact filenames, so a rename means updating its `src` too.
+`index.html` references these by exact filename; rename one and update its `src`.
 
 | File | Where it shows |
 | --- | --- |
-| `profile.jpg` | Contact portrait, 4:5, cropped toward the top (`object-position` in `.portrait img`) |
+| `profile.jpg` | Contact portrait, 4:5; crop set by `object-position` in `.portrait img` |
 | `fridayflicks.png` | FridayFlicks phone screenshot; also a hero slide |
-| `manim-lesson-builder/lesson.mp4`, `poster.jpg` | Manim math lesson and its poster frame |
-| `manim-lesson-builder/history-lesson.mp4`, `history-poster.jpg` | Manim history lesson and its poster frame; the poster is also the first hero slide |
+| `manim-lesson-builder/lesson.mp4`, `poster.jpg` | Manim math lesson and poster |
+| `manim-lesson-builder/history-lesson.mp4`, `history-poster.jpg` | Manim history lesson and poster; the poster is also the first hero slide |
 | `sec-simplifier/footnote-app.png` | Footnote app screenshot; also a hero slide |
-| `Yun_Chung_(Eric)_Liu_Resume.pdf` | Résumé links in the nav and Contact. Replace the file in place and bump "Updated …" in `index.html` |
-| `og-card.png` | 1200×630 link preview; re-render it if the headline changes |
+| `Yun_Chung_(Eric)_Liu_Resume.pdf` | Linked from the nav and Contact. Replace in place, then bump "Updated …" in `index.html` |
+| `og-card.png` | 1200×630 link preview; re-render when the headline changes |
 
-The Run Bear Run! slide loads its cover from itch.io, not from here. `bear-run/`, `fridayflicks/`, `work/ford/` and `work/morningstar/` are empty placeholders for future media.
+The Run Bear Run! slide's cover loads from itch.io. `bear-run/`, `fridayflicks/`, `work/ford/` and `work/morningstar/` are empty placeholders.
 
 ## Adding media
 
