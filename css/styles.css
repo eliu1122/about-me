@@ -539,7 +539,7 @@ h1, h2, h3, h4 {
    height to keep this column as short as the others. */
 .job__when .status { margin-top: .1rem; padding: .12rem .65rem; font-size: .66rem; }
 
-.job h3 { font-size: 1.35rem; margin-bottom: .3rem; color: var(--ink); transition: color .2s; }
+.job h3 { font-size: 1.35rem; margin-bottom: .3rem; color: var(--ink); text-decoration: underline transparent 2px; text-underline-offset: .22em; transition: color .2s, text-decoration-color .2s; }
 .job__role { color: var(--ink-2); font-weight: 500; font-size: .97rem; display: block; }
 .job__blurb { color: var(--muted); font-size: .95rem; line-height: 1.55; display: block; max-width: 62ch; margin-top: .45rem; }  /* summary while collapsed */
 .job__body[open] .job__blurb { display: none; }  /* the full text covers it once open */
@@ -551,13 +551,11 @@ h1, h2, h3, h4 {
 .job__summary {
   display: flex; align-items: baseline; justify-content: space-between;
   gap: 1rem 1.5rem; flex-wrap: wrap; cursor: pointer;
-  margin: -.75rem -1.1rem; padding: .75rem 1.1rem; border-radius: 22px; list-style: none;
-  transition: background .2s;
+  margin: -.75rem -1.1rem; padding: .75rem 1.1rem; border-radius: 12px; list-style: none;
 }
-.job__summary:hover { background: var(--mint-wash); }  /* the whole row is the button */
 .job__summary::-webkit-details-marker { display: none; }
-.job__summary:hover h3 { color: var(--mint); }
-.job__summary:focus-visible { outline: 2.5px solid var(--mint); outline-offset: 4px; border-radius: 6px; }
+.job__summary:hover h3 { color: var(--mint); text-decoration-color: currentColor; }
+.job__summary:focus-visible { outline: 2.5px solid var(--mint); outline-offset: 0; border-radius: 12px; }
 .job__titles { min-width: 0; flex: 1 1 24rem; }  /* keeps "Read more" beside it until the row is narrow */
 
 .job__more {
