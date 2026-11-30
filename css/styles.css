@@ -554,7 +554,6 @@ h1, h2, h3, h4 {
   margin: -.75rem -1.1rem; padding: .75rem 1.1rem; border-radius: 12px; list-style: none;
 }
 .job__summary::-webkit-details-marker { display: none; }
-.job__summary:hover h3 { color: var(--mint); text-decoration-color: currentColor; }
 .job__summary:focus-visible { outline: 2.5px solid var(--mint); outline-offset: 0; border-radius: 12px; }
 .job__titles { min-width: 0; flex: 1 1 24rem; }  /* keeps "Read more" beside it until the row is narrow */
 
@@ -565,14 +564,20 @@ h1, h2, h3, h4 {
 }
 .job__more::before { content: "Read more"; }
 details[open] .job__more::before { content: "Hide"; }
-.job__summary:hover .job__more { color: var(--mint); }
 .job__more svg {
   width: 30px; height: 30px; padding: 7px; border-radius: 50%;
   border: 1px solid var(--line-strong);
   transition: transform .25s ease, background-color .2s, border-color .2s, color .2s;
 }
-.job__summary:hover .job__more svg { background-color: var(--mint); border-color: var(--mint); color: var(--paper); }
 details[open] .job__more svg { transform: rotate(180deg); }
+
+/* Hover: no box behind the row. The title underlines like a link and the chevron fills in.
+   Only where a pointer really hovers; otherwise a tap leaves it stuck on. */
+@media (hover: hover) {
+  .job__summary:hover h3 { color: var(--mint); text-decoration-color: currentColor; }
+  .job__summary:hover .job__more { color: var(--mint); }
+  .job__summary:hover .job__more svg { background-color: var(--mint); border-color: var(--mint); color: var(--paper); }
+}
 
 /* The opened details sit in their own card, so they read as a separate layer from the row's
    summary rather than the summary just getting longer. Paper on the white Experience band,
