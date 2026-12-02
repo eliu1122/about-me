@@ -156,6 +156,7 @@ h1, h2, h3, h4 {
   .nav__links a:hover::after { transform: scaleX(1); }
 }
 .nav__links a.is-active { color: var(--ink); }  /* no bold: it widens the text and nudges the links */
+.nav__ext { display: inline-block; width: .8em; height: .8em; margin-left: .25em; vertical-align: -.02em; opacity: .7; }  /* marks the link that leaves the page */
 .nav__links a.is-active::after { transform: scaleX(1); background: var(--mint); }
 
 .icon-btn {
