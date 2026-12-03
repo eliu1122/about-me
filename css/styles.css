@@ -151,13 +151,13 @@ h1, h2, h3, h4 {
   background: var(--line-strong); border-radius: 2px;
   transform: scaleX(0); transition: transform .2s ease, background-color .2s;
 }
-@media (hover: hover) {  /* a tap would leave it stuck on */
-  .nav__links a:hover { color: var(--ink); }
+.nav__links a.is-active { color: var(--ink); }  /* no bold: it widens the text and nudges the links */
+.nav__links a.is-active::after { transform: scaleX(1); background: var(--mint); }
+.nav__ext { display: inline-block; width: .8em; height: .8em; margin-left: .25em; vertical-align: -.02em; opacity: .7; }  /* marks the link that leaves the page */
+@media (hover: hover) {  /* a tap would leave it stuck on; after .is-active so hover wins */
+  .nav__links a:hover { color: var(--mint); }
   .nav__links a:hover::after { transform: scaleX(1); }
 }
-.nav__links a.is-active { color: var(--ink); }  /* no bold: it widens the text and nudges the links */
-.nav__ext { display: inline-block; width: .8em; height: .8em; margin-left: .25em; vertical-align: -.02em; opacity: .7; }  /* marks the link that leaves the page */
-.nav__links a.is-active::after { transform: scaleX(1); background: var(--mint); }
 
 .icon-btn {
   border: 1px solid var(--line); background: transparent; color: var(--ink-2);
