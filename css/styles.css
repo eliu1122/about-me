@@ -145,16 +145,17 @@ h1, h2, h3, h4 {
   padding: .5rem .8rem; border-radius: 999px; display: block;
   transition: color .2s;
 }
-/* One underline for both states: hover previews it in gray, the current section gets it in mint. */
+/* One underline for both states: the current section keeps it, and hover turns the link mint
+   like the Contact links do. */
 .nav__links a::after {
   content: ""; display: block; height: 2px; width: 18px; margin: 3px auto -5px;
-  background: var(--line-strong); border-radius: 2px;
-  transform: scaleX(0); transition: transform .2s ease, background-color .2s;
+  background: var(--mint); border-radius: 2px;
+  transform: scaleX(0); transition: transform .2s ease;
 }
 .nav__links a.is-active { color: var(--ink); }  /* no bold: it widens the text and nudges the links */
-.nav__links a.is-active::after { transform: scaleX(1); background: var(--mint); }
+.nav__links a.is-active::after { transform: scaleX(1); }
 .nav__ext { display: inline-block; width: .8em; height: .8em; margin-left: .25em; vertical-align: -.02em; opacity: .7; }  /* marks the link that leaves the page */
-@media (hover: hover) {  /* a tap would leave it stuck on; after .is-active so hover wins */
+@media (hover: hover) {  /* a tap would leave it stuck on */
   .nav__links a:hover { color: var(--mint); }
   .nav__links a:hover::after { transform: scaleX(1); }
 }
