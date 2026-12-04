@@ -13,5 +13,5 @@ python3 -m http.server 8000   # http://localhost:8000
 | `caseline-prd.html` | Caseline PRD, not linked from the page yet |
 | `css/styles.css` | Styles; tokens in `:root` |
 | `js/main.js` | Nav, theme, slideshow, demos |
-| `js/analytics.js` | PostHog, off on localhost; `?notrack=1` excludes your browser, `?notrack=0` undoes it |
+| `js/analytics.js` | PostHog, off on localhost; `?notrack=1` excludes your browser (`=0` undoes) |
 | `media/` | Images, video, résumé ([inventory](media/README.md)) |
