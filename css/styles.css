@@ -180,8 +180,8 @@ h1, h2, h3, h4 {
 
 /* ---------- Hero ---------- */
 
-/* The hero sits on its own white band, like Experience, so it reads as a separate zone from
-   Projects. The section spans the window and the .wrap inside it holds the content. */
+/* The hero sits on its own white band, like Projects, so it reads as a separate zone from
+   Experience below it. The section spans the window and the .wrap inside it holds the content. */
 .hero {
   padding-block: clamp(1.5rem, 3vw, 2.5rem) clamp(2rem, 3.5vw, 3rem);
   background: var(--card);
@@ -592,8 +592,8 @@ details[open] .job__more svg { transform: rotate(180deg); }
 }
 
 /* The opened details sit in their own card, so they read as a separate layer from the row's
-   summary rather than the summary just getting longer. Paper on the white Experience band,
-   white on the paper Projects band. */
+   summary rather than the summary just getting longer. Paper on the white Projects band,
+   white on the paper Experience band. */
 .job__detail {
   margin-top: 1.1rem; padding: .35rem clamp(1rem, 3vw, 1.6rem) clamp(1.1rem, 3vw, 1.5rem);
   background: var(--card); border: 1px solid var(--line);
@@ -614,7 +614,7 @@ details[open] .job__more svg { transform: rotate(180deg); }
 
 /* ---------- Two lists, two treatments ---------- */
 
-/* Experience sits on its own ground so the eye registers a different zone. */
+/* Projects sit on their own ground so the eye registers a different zone. */
 .section--tint { background: var(--card); }
 .section--tint + .section { border-top: 0; }
 
