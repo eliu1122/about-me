@@ -159,7 +159,7 @@ h1, h2, h3, h4 {
   transition: transform .25s ease;
 }
 @media (hover: hover) {  /* a tap would leave it stuck on */
-  .nav__links a:hover { color: var(--mint); }
+  .nav__links a:hover { color: var(--mint-bright); }
   .nav__links a:hover::after { transform: scaleX(1); }
   .nav__links a:hover .nav__ext { transform: translate(2px, -2px); }
 }
@@ -423,7 +423,7 @@ h1, h2, h3, h4 {
    site's nav, with the same type, rules, and card surfaces as the home page. */
 .doc { max-width: calc(760px + 2 * var(--gutter)); padding-block: clamp(2.5rem, 5vw, 4rem) clamp(3rem, 6vw, 5rem); }
 .doc__back { font-family: var(--mono); font-size: .76rem; letter-spacing: .06em; color: var(--muted); text-decoration: none; }
-.doc__back:hover { color: var(--mint); }
+.doc__back:hover { color: var(--mint-bright); }
 .doc h1 { font-size: clamp(2.1rem, 4.5vw, 3rem); margin: 1.25rem 0 0; }
 .doc h2 { font-size: 1.3rem; margin: 2.5rem 0 0; }
 .doc p { margin: .75rem 0 0; color: var(--ink-2); }
@@ -586,9 +586,9 @@ details[open] .job__more svg { transform: rotate(180deg); }
 /* Hover: no box behind the row. The title underlines like a link and the chevron fills in.
    Only where a pointer really hovers; otherwise a tap leaves it stuck on. */
 @media (hover: hover) {
-  .job__summary:hover h3 { color: var(--mint); text-decoration-color: currentColor; }
-  .job__summary:hover .job__more { color: var(--mint); }
-  .job__summary:hover .job__more svg { background-color: var(--mint); border-color: var(--mint); color: var(--paper); }
+  .job__summary:hover h3 { color: var(--mint-bright); text-decoration-color: currentColor; }
+  .job__summary:hover .job__more { color: var(--mint-bright); }
+  .job__summary:hover .job__more svg { background-color: var(--mint-bright); border-color: var(--mint-bright); color: var(--paper); }
 }
 
 /* The opened details sit in their own card, so they read as a separate layer from the row's
@@ -643,7 +643,7 @@ details[open] .job__more svg { transform: rotate(180deg); }
   padding: 1rem .25rem; text-decoration: none; color: var(--ink);
   transition: padding .25s ease, color .2s;
 }
-.links a:hover { padding-left: .75rem; color: var(--mint); }
+.links a:hover { padding-left: .75rem; color: var(--mint-bright); }
 .links .what { font-family: var(--mono); font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; }
 .links .arrow { transition: transform .25s ease; width: 15px; height: 15px; }
 .links a:hover .arrow { transform: translate(4px, -4px); }
@@ -694,7 +694,7 @@ details[open] .job__more svg { transform: rotate(180deg); }
 .slide__frame--fit img { object-fit: contain; padding: 1.25rem; }
 .slide__text { display: block; margin-top: 1rem; text-align: center; }
 .slide__title { display: block; font-family: var(--display); font-weight: 700; font-size: 1.15rem; color: var(--ink); }
-.slide:hover .slide__title { color: var(--mint); }
+.slide:hover .slide__title { color: var(--mint-bright); }
 .slide__role { display: block; margin-top: .15rem; font-size: .93rem; color: var(--muted); }
 
 .slides__controls { display: flex; align-items: center; justify-content: center; gap: .75rem; margin-top: 1rem; }
