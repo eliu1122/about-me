@@ -382,6 +382,223 @@
   </a>
 </section>
 
+<!-- ============================ WORK ============================ -->
+<section class="section section--tint" id="experience">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <h2>Experience</h2>
+    </div>
+
+    <div class="timeline timeline--work">
+
+      <article class="job reveal">
+        <div class="job__when">
+          <b>Morningstar</b>
+          July 2023 &ndash; June 2026<br>Chicago, IL
+        </div>
+
+        <details class="job__body">
+          <summary class="job__summary">
+            <span class="job__titles">
+              <h3>Software Engineer</h3>
+              <span class="job__role">Morningstar Indexes</span>
+              <span class="job__blurb">Cut historical file requests for 1,000+ clients <strong>from days of manual input to minutes</strong>, <strong>stood in for the lead PM</strong> to launch a self-serve page that ended most of the <strong>4&ndash;5 weekly escalations</strong> to engineering, and turned stakeholder requirements into SmartX, a data offering that brings in <strong>$50K a year</strong>.</span>
+            </span>
+            <span class="job__more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </summary>
+
+          <div class="job__detail">
+            <p>
+              For three years I worked on Morningstar&rsquo;s index data: the constituents, hedges,
+              and FX rates that clients license and build products on. My job was connecting that
+              data to the people who depend on it, both the clients receiving files and the
+              operations team keeping the numbers right. On the bigger projects that meant starting
+              with those teams to pin down what they needed, then scoping and building it myself in
+              Java, Spring Boot, Hibernate, and React.
+            </p>
+            <ul class="job__wins">
+              <li>
+                Owned <strong>Historical Bulk Delivery</strong> end to end. I gathered requirements
+                from the operations and client-facing teams, scoped the build, and shipped it. Files
+                now reach <strong>1,000+ clients</strong>, and data entry dropped from days to
+                minutes.
+              </li>
+              <li>
+                Stood in for the lead PM on the <strong>Portfolio Observability</strong> page.
+                Operations had no view into portfolio data, so they escalated
+                <strong>4&ndash;5 data issues a week</strong> to engineering. I gathered their needs,
+                aligned with principal engineers on what to expose, and launched a self-serve page
+                with constituents, hedge data, FX rates, and reload/recalculate that eliminated most
+                of those escalations.
+              </li>
+              <li>
+                Launched <strong>SmartX data delivery</strong>, a client-facing data offering that
+                brings in about <strong>$50K a year</strong>. I worked with business stakeholders to
+                align on delivery requirements, then built it in Spring Boot and HCL.
+              </li>
+              <li>
+                Consolidated 200+ index documents into one table on
+                <a href="https://indexes.morningstar.com/resources" target="_blank" rel="noopener">indexes.morningstar.com/resources</a>
+                so clients could find them without asking us.
+              </li>
+            </ul>
+
+            <!-- A recreation of the Portfolio Observability page's layout — no screenshot, no
+                 real portfolio data. Every name and number below is invented for illustration;
+                 the tabs and buttons are wired up (see .obs in main.js) so it actually behaves
+                 like the real page, just with fictional content. -->
+            <figure class="obs" data-updated="Just now">
+              <div class="obs__stage">
+              <p class="obs__hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9l5 12 1.8-5.2L21 14Z"/><path d="M7.2 2.2 8 5.1M2.2 7.2l2.9.8M14.1 4.9 12 7M4.9 14.1 7 12"/></svg>
+                Interactive recreation &middot; try the tabs
+              </p>
+              <div class="obs__window">
+                <div class="obs__chrome" aria-hidden="true">
+                  <span class="obs__dots"><i></i><i></i><i></i></span>
+                  <span class="obs__url">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                    portfolio-observability / global-equity-leaders
+                  </span>
+                </div>
+                <div class="obs__bar">
+                  <div class="obs__portfolio">
+                    <span class="obs__label">Portfolio</span>
+                    <span class="obs__name">Global Equity Leaders Index</span>
+                  </div>
+                  <div class="obs__actions">
+                    <button class="obs__btn" type="button" data-obs-action="reload">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16m0 5v-5h5"/></svg>
+                      Reload
+                    </button>
+                    <button class="obs__btn obs__btn--primary" type="button" data-obs-action="recalculate">Recalculate</button>
+                  </div>
+                </div>
+
+                <div class="obs__tabs" role="tablist">
+                  <button class="obs__tab is-active" type="button" role="tab" aria-selected="true" data-obs-tab="portfolio">Portfolio</button>
+                  <button class="obs__tab" type="button" role="tab" aria-selected="false" data-obs-tab="constituents">Constituents</button>
+                  <button class="obs__tab" type="button" role="tab" aria-selected="false" data-obs-tab="hedge">Hedge</button>
+                  <button class="obs__tab" type="button" role="tab" aria-selected="false" data-obs-tab="fx">FX Rates</button>
+                </div>
+
+                <div class="obs__panel" data-obs-panel="portfolio">
+                  <div class="obs__stats">
+                    <div class="obs__stat"><span class="obs__stat-n">87</span><span class="obs__stat-l">Constituents</span></div>
+                    <div class="obs__stat"><span class="obs__stat-n">USD</span><span class="obs__stat-l">Base currency</span></div>
+                    <div class="obs__stat"><span class="obs__stat-n">Net TR</span><span class="obs__stat-l">Index variant</span></div>
+                    <div class="obs__stat"><span class="obs__stat-n obs__updated-value">Just now</span><span class="obs__stat-l">Last recalculated</span></div>
+                  </div>
+                </div>
+
+                <div class="obs__panel" data-obs-panel="constituents" hidden>
+                  <table>
+                    <thead><tr><th>Constituent</th><th>Weight</th><th>Sector</th></tr></thead>
+                    <tbody>
+                      <tr><td>Alpha Industries</td><td>4.8%</td><td>Technology</td></tr>
+                      <tr><td>Beta Materials Co.</td><td>3.2%</td><td>Materials</td></tr>
+                      <tr><td>Gamma Robotics</td><td>2.9%</td><td>Industrials</td></tr>
+                      <tr><td>Delta Consumer Group</td><td>2.4%</td><td>Consumer</td></tr>
+                      <tr class="obs__more-row"><td colspan="3">+ 83 more</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="obs__panel" data-obs-panel="hedge" hidden>
+                  <table>
+                    <thead><tr><th>Exposure</th><th>Hedge ratio</th><th>Instrument</th></tr></thead>
+                    <tbody>
+                      <tr><td>EUR / USD</td><td>98.5%</td><td>FX Forward</td></tr>
+                      <tr><td>GBP / USD</td><td>97.1%</td><td>FX Forward</td></tr>
+                      <tr><td>JPY / USD</td><td>95.4%</td><td>FX Forward</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="obs__panel" data-obs-panel="fx" hidden>
+                  <table>
+                    <thead><tr><th>Pair</th><th>Rate</th><th>As of</th></tr></thead>
+                    <tbody>
+                      <tr><td>EUR / USD</td><td>1.0842</td><td class="obs__updated-value">Just now</td></tr>
+                      <tr><td>GBP / USD</td><td>1.2657</td><td class="obs__updated-value">Just now</td></tr>
+                      <tr><td>JPY / USD</td><td>149.32</td><td class="obs__updated-value">Just now</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+
+              </div>
+              </div>
+              <figcaption class="obs__caption">
+                A replication of the <strong>Portfolio Observability</strong> page above, rebuilt
+                from memory &mdash; same layout, tabs, and controls. The tabs and buttons work;
+                every name and number is invented.
+              </figcaption>
+            </figure>
+          </div>
+        </details>
+      </article>
+
+      <article class="job reveal">
+        <div class="job__when">
+          <b>LB Networks</b>
+          June 2022 &ndash; Sept 2022<br>St. Louis, MO
+        </div>
+
+        <details class="job__body">
+          <summary class="job__summary">
+            <span class="job__titles">
+              <h3>Software UX Developer Intern</h3>
+              <span class="job__role">OcularIP</span>
+              <span class="job__blurb">Turned usability pain points in the OcularIP web portal into UI fixes for <strong>130 service provider companies</strong>, including redesigned Subscription Panel graphs so customers could read their usage at a glance.</span>
+            </span>
+            <span class="job__more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </summary>
+
+          <div class="job__detail">
+            <p>
+              My first job with real customers on the other end. I worked on OcularIP 6.0.4, a
+              network monitoring product used by 130 service providers, adding and fixing features
+              in ReactJS and Material UI. I reworked the graphs on the Subscription Panel to be
+              easier to read and cleaned up its buttons. Small stuff, but the kind of thing people
+              using it every day would notice.
+            </p>
+          </div>
+        </details>
+      </article>
+
+      <article class="job reveal">
+        <div class="job__when">
+          <b>Ford</b>
+          June 2021 &ndash; Aug 2021<br>Shanghai, CN
+        </div>
+
+        <details class="job__body">
+          <summary class="job__summary">
+            <span class="job__titles">
+              <h3>Data Science Intern</h3>
+              <span class="job__role">Ford Lincoln, China</span>
+              <span class="job__blurb">Analyzed <strong>100,000+ Lincoln prospects</strong> in SQL to find the <strong>top 3 factors driving conversion</strong>, then built a React dashboard that shifted the team&rsquo;s resources toward the highest-converting prospects.</span>
+            </span>
+            <span class="job__more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </summary>
+
+          <div class="job__detail">
+            <p>
+              The Lincoln team kept asking one question: of everyone who walks into a showroom, who
+              actually buys a car? I ran correlation analysis in SQL across 100,000+ prospective
+              customers, looking at age, showroom visits, test drives, and other factors, and found
+              the three that mattered most for conversion. Then I built a dashboard in ReactJS so
+              managers could dig into it themselves instead of seeing the numbers once in a slide.
+            </p>
+
+          </div>
+        </details>
+      </article>
+
+    </div>
+  </div>
+</section>
+
 <!-- ============================ BUILDING ============================ -->
 <section class="section" id="projects">
   <div class="wrap">
@@ -640,223 +857,6 @@
                 </span>
               </a>
             </div>
-          </div>
-        </details>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============================ WORK ============================ -->
-<section class="section section--tint" id="experience">
-  <div class="wrap">
-    <div class="section__head reveal">
-      <h2>Experience</h2>
-    </div>
-
-    <div class="timeline timeline--work">
-
-      <article class="job reveal">
-        <div class="job__when">
-          <b>Morningstar</b>
-          July 2023 &ndash; June 2026<br>Chicago, IL
-        </div>
-
-        <details class="job__body">
-          <summary class="job__summary">
-            <span class="job__titles">
-              <h3>Software Engineer</h3>
-              <span class="job__role">Morningstar Indexes</span>
-              <span class="job__blurb">Cut historical file requests for 1,000+ clients <strong>from days of manual input to minutes</strong>, <strong>stood in for the lead PM</strong> to launch a self-serve page that ended most of the <strong>4&ndash;5 weekly escalations</strong> to engineering, and turned stakeholder requirements into SmartX, a data offering that brings in <strong>$50K a year</strong>.</span>
-            </span>
-            <span class="job__more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </summary>
-
-          <div class="job__detail">
-            <p>
-              For three years I worked on Morningstar&rsquo;s index data: the constituents, hedges,
-              and FX rates that clients license and build products on. My job was connecting that
-              data to the people who depend on it, both the clients receiving files and the
-              operations team keeping the numbers right. On the bigger projects that meant starting
-              with those teams to pin down what they needed, then scoping and building it myself in
-              Java, Spring Boot, Hibernate, and React.
-            </p>
-            <ul class="job__wins">
-              <li>
-                Owned <strong>Historical Bulk Delivery</strong> end to end. I gathered requirements
-                from the operations and client-facing teams, scoped the build, and shipped it. Files
-                now reach <strong>1,000+ clients</strong>, and data entry dropped from days to
-                minutes.
-              </li>
-              <li>
-                Stood in for the lead PM on the <strong>Portfolio Observability</strong> page.
-                Operations had no view into portfolio data, so they escalated
-                <strong>4&ndash;5 data issues a week</strong> to engineering. I gathered their needs,
-                aligned with principal engineers on what to expose, and launched a self-serve page
-                with constituents, hedge data, FX rates, and reload/recalculate that eliminated most
-                of those escalations.
-              </li>
-              <li>
-                Launched <strong>SmartX data delivery</strong>, a client-facing data offering that
-                brings in about <strong>$50K a year</strong>. I worked with business stakeholders to
-                align on delivery requirements, then built it in Spring Boot and HCL.
-              </li>
-              <li>
-                Consolidated 200+ index documents into one table on
-                <a href="https://indexes.morningstar.com/resources" target="_blank" rel="noopener">indexes.morningstar.com/resources</a>
-                so clients could find them without asking us.
-              </li>
-            </ul>
-
-            <!-- A recreation of the Portfolio Observability page's layout — no screenshot, no
-                 real portfolio data. Every name and number below is invented for illustration;
-                 the tabs and buttons are wired up (see .obs in main.js) so it actually behaves
-                 like the real page, just with fictional content. -->
-            <figure class="obs" data-updated="Just now">
-              <div class="obs__stage">
-              <p class="obs__hint">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9l5 12 1.8-5.2L21 14Z"/><path d="M7.2 2.2 8 5.1M2.2 7.2l2.9.8M14.1 4.9 12 7M4.9 14.1 7 12"/></svg>
-                Interactive recreation &middot; try the tabs
-              </p>
-              <div class="obs__window">
-                <div class="obs__chrome" aria-hidden="true">
-                  <span class="obs__dots"><i></i><i></i><i></i></span>
-                  <span class="obs__url">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-                    portfolio-observability / global-equity-leaders
-                  </span>
-                </div>
-                <div class="obs__bar">
-                  <div class="obs__portfolio">
-                    <span class="obs__label">Portfolio</span>
-                    <span class="obs__name">Global Equity Leaders Index</span>
-                  </div>
-                  <div class="obs__actions">
-                    <button class="obs__btn" type="button" data-obs-action="reload">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16m0 5v-5h5"/></svg>
-                      Reload
-                    </button>
-                    <button class="obs__btn obs__btn--primary" type="button" data-obs-action="recalculate">Recalculate</button>
-                  </div>
-                </div>
-
-                <div class="obs__tabs" role="tablist">
-                  <button class="obs__tab is-active" type="button" role="tab" aria-selected="true" data-obs-tab="portfolio">Portfolio</button>
-                  <button class="obs__tab" type="button" role="tab" aria-selected="false" data-obs-tab="constituents">Constituents</button>
-                  <button class="obs__tab" type="button" role="tab" aria-selected="false" data-obs-tab="hedge">Hedge</button>
-                  <button class="obs__tab" type="button" role="tab" aria-selected="false" data-obs-tab="fx">FX Rates</button>
-                </div>
-
-                <div class="obs__panel" data-obs-panel="portfolio">
-                  <div class="obs__stats">
-                    <div class="obs__stat"><span class="obs__stat-n">87</span><span class="obs__stat-l">Constituents</span></div>
-                    <div class="obs__stat"><span class="obs__stat-n">USD</span><span class="obs__stat-l">Base currency</span></div>
-                    <div class="obs__stat"><span class="obs__stat-n">Net TR</span><span class="obs__stat-l">Index variant</span></div>
-                    <div class="obs__stat"><span class="obs__stat-n obs__updated-value">Just now</span><span class="obs__stat-l">Last recalculated</span></div>
-                  </div>
-                </div>
-
-                <div class="obs__panel" data-obs-panel="constituents" hidden>
-                  <table>
-                    <thead><tr><th>Constituent</th><th>Weight</th><th>Sector</th></tr></thead>
-                    <tbody>
-                      <tr><td>Alpha Industries</td><td>4.8%</td><td>Technology</td></tr>
-                      <tr><td>Beta Materials Co.</td><td>3.2%</td><td>Materials</td></tr>
-                      <tr><td>Gamma Robotics</td><td>2.9%</td><td>Industrials</td></tr>
-                      <tr><td>Delta Consumer Group</td><td>2.4%</td><td>Consumer</td></tr>
-                      <tr class="obs__more-row"><td colspan="3">+ 83 more</td></tr>
-                    </tbody>
-                  </table>
-                </div>
-
-                <div class="obs__panel" data-obs-panel="hedge" hidden>
-                  <table>
-                    <thead><tr><th>Exposure</th><th>Hedge ratio</th><th>Instrument</th></tr></thead>
-                    <tbody>
-                      <tr><td>EUR / USD</td><td>98.5%</td><td>FX Forward</td></tr>
-                      <tr><td>GBP / USD</td><td>97.1%</td><td>FX Forward</td></tr>
-                      <tr><td>JPY / USD</td><td>95.4%</td><td>FX Forward</td></tr>
-                    </tbody>
-                  </table>
-                </div>
-
-                <div class="obs__panel" data-obs-panel="fx" hidden>
-                  <table>
-                    <thead><tr><th>Pair</th><th>Rate</th><th>As of</th></tr></thead>
-                    <tbody>
-                      <tr><td>EUR / USD</td><td>1.0842</td><td class="obs__updated-value">Just now</td></tr>
-                      <tr><td>GBP / USD</td><td>1.2657</td><td class="obs__updated-value">Just now</td></tr>
-                      <tr><td>JPY / USD</td><td>149.32</td><td class="obs__updated-value">Just now</td></tr>
-                    </tbody>
-                  </table>
-                </div>
-
-              </div>
-              </div>
-              <figcaption class="obs__caption">
-                A replication of the <strong>Portfolio Observability</strong> page above, rebuilt
-                from memory &mdash; same layout, tabs, and controls. The tabs and buttons work;
-                every name and number is invented.
-              </figcaption>
-            </figure>
-          </div>
-        </details>
-      </article>
-
-      <article class="job reveal">
-        <div class="job__when">
-          <b>LB Networks</b>
-          June 2022 &ndash; Sept 2022<br>St. Louis, MO
-        </div>
-
-        <details class="job__body">
-          <summary class="job__summary">
-            <span class="job__titles">
-              <h3>Software UX Developer Intern</h3>
-              <span class="job__role">OcularIP</span>
-              <span class="job__blurb">Turned usability pain points in the OcularIP web portal into UI fixes for <strong>130 service provider companies</strong>, including redesigned Subscription Panel graphs so customers could read their usage at a glance.</span>
-            </span>
-            <span class="job__more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </summary>
-
-          <div class="job__detail">
-            <p>
-              My first job with real customers on the other end. I worked on OcularIP 6.0.4, a
-              network monitoring product used by 130 service providers, adding and fixing features
-              in ReactJS and Material UI. I reworked the graphs on the Subscription Panel to be
-              easier to read and cleaned up its buttons. Small stuff, but the kind of thing people
-              using it every day would notice.
-            </p>
-          </div>
-        </details>
-      </article>
-
-      <article class="job reveal">
-        <div class="job__when">
-          <b>Ford</b>
-          June 2021 &ndash; Aug 2021<br>Shanghai, CN
-        </div>
-
-        <details class="job__body">
-          <summary class="job__summary">
-            <span class="job__titles">
-              <h3>Data Science Intern</h3>
-              <span class="job__role">Ford Lincoln, China</span>
-              <span class="job__blurb">Analyzed <strong>100,000+ Lincoln prospects</strong> in SQL to find the <strong>top 3 factors driving conversion</strong>, then built a React dashboard that shifted the team&rsquo;s resources toward the highest-converting prospects.</span>
-            </span>
-            <span class="job__more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </summary>
-
-          <div class="job__detail">
-            <p>
-              The Lincoln team kept asking one question: of everyone who walks into a showroom, who
-              actually buys a car? I ran correlation analysis in SQL across 100,000+ prospective
-              customers, looking at age, showroom visits, test drives, and other factors, and found
-              the three that mattered most for conversion. Then I built a dashboard in ReactJS so
-              managers could dig into it themselves instead of seeing the numbers once in a slide.
-            </p>
-
           </div>
         </details>
       </article>
