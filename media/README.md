@@ -15,14 +15,4 @@ The hero slideshow reuses the history poster, Footnote and FridayFlicks images; 
 
 ## Adding media
 
-Put the file in `media/` and add a figure to `index.html` (`<img>` works the same way):
-
-```html
-<!-- mp4s under ~20 MB; embed anything bigger (Slides, YouTube, Loom, PDF) -->
-<figure class="media">
-  <video src="media/project/demo.mp4" controls playsinline poster="media/project/poster.jpg"></video>
-</figure>
-<figure class="media media--embed">
-  <iframe src="EMBED_URL" title="Walkthrough" allowfullscreen loading="lazy"></iframe>
-</figure>
-```
+Add a `<figure class="media">` around an `<img>` or `<video>` in `index.html`. Keep mp4s under ~20 MB; embed anything bigger (YouTube, Loom, Slides) with `<figure class="media media--embed">` around an `<iframe>`.
