@@ -2,6 +2,8 @@
 
 Yun-Chung (Eric) Liu's personal site. Plain HTML/CSS/JS; pushing to `main` deploys it to GitHub Pages, on the domain in `CNAME`.
 
+In progress: adding sensor projects to the site.
+
 ```bash
 python3 -m http.server 8000   # http://localhost:8000
 ```
