@@ -240,6 +240,7 @@ h1, h2, h3, h4 {
 .btn--ghost { border-color: var(--line-strong); color: var(--ink); }
 .btn--ghost:hover { background: var(--card); border-color: var(--mint); }
 .btn svg { width: 16px; height: 16px; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.4rem; }
 
 /* ---------- Sections ---------- */
 
