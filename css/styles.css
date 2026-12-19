@@ -352,6 +352,8 @@ h1, h2, h3, h4 {
 /* A still crop of the screenshot, from the question through the first quote (y 360-1385 of 1938). */
 .media--app__crop { display: block; aspect-ratio: 900 / 1025; overflow: hidden; }
 .media--app__crop img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 39.4%; }
+a.media--app__crop { cursor: zoom-in; }  /* opens the full screenshot */
+a.media--app__crop:focus-visible { outline-offset: -3px; }  /* keep the ring inside the frame's clipped corners */
 
 .media figcaption { font-size: .85rem; color: var(--muted); padding: .75rem 1rem; border-top: 1px solid var(--line); }
 
