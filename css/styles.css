@@ -347,10 +347,11 @@ h1, h2, h3, h4 {
 .media--embed iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; }
 
 /* A tall app screenshot: cap the width so it reads as the narrow single-column app it is,
-   and let it scroll inside a fixed-height frame instead of running 900px down the page. */
+   and show a still crop instead of running 900px down the page. */
 .media--app { max-width: 480px; margin-inline: auto; }
-.media--app__scroll { max-height: 560px; overflow-y: auto; overscroll-behavior: contain; }
-.media--app__scroll img { display: block; }
+/* A still crop of the screenshot, from the question through the first quote (y 360-1385 of 1938). */
+.media--app__crop { display: block; aspect-ratio: 900 / 1025; overflow: hidden; }
+.media--app__crop img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 39.4%; }
 
 .media figcaption { font-size: .85rem; color: var(--muted); padding: .75rem 1rem; border-top: 1px solid var(--line); }
 
