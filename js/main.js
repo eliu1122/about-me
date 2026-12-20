@@ -217,17 +217,29 @@
     var tabs = obs.querySelectorAll('.obs__tab');
     var panels = obs.querySelectorAll('.obs__panel');
 
-    tabs.forEach(function (tab) {
-      tab.addEventListener('click', function () {
-        var name = tab.getAttribute('data-obs-tab');
-        tabs.forEach(function (t) {
-          var on = t === tab;
-          t.classList.toggle('is-active', on);
-          t.setAttribute('aria-selected', String(on));
-        });
-        panels.forEach(function (p) {
-          p.hidden = p.getAttribute('data-obs-panel') !== name;
-        });
+    function select(tab) {
+      var name = tab.getAttribute('data-obs-tab');
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.classList.toggle('is-active', on);
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+      });
+      panels.forEach(function (p) {
+        p.hidden = p.getAttribute('data-obs-panel') !== name;
+      });
+    }
+
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { select(tab); });
+      // Standard tab keys: arrows move between tabs, Home and End jump to the ends.
+      tab.addEventListener('keydown', function (e) {
+        var next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (next === undefined) return;
+        e.preventDefault();
+        var target = tabs[(next + tabs.length) % tabs.length];
+        select(target);
+        target.focus();
       });
     });
 
