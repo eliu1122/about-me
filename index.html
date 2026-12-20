@@ -463,14 +463,14 @@
                   </div>
                 </div>
 
-                <div class="obs__tabs" role="tablist">
-                  <button class="obs__tab is-active" type="button" role="tab" aria-selected="true" data-obs-tab="portfolio">Portfolio</button>
-                  <button class="obs__tab" type="button" role="tab" aria-selected="false" data-obs-tab="constituents">Constituents</button>
-                  <button class="obs__tab" type="button" role="tab" aria-selected="false" data-obs-tab="hedge">Hedge</button>
-                  <button class="obs__tab" type="button" role="tab" aria-selected="false" data-obs-tab="fx">FX Rates</button>
+                <div class="obs__tabs" role="tablist" aria-label="Portfolio views">
+                  <button class="obs__tab is-active" type="button" role="tab" id="obs-tab-portfolio" aria-controls="obs-panel-portfolio" aria-selected="true" data-obs-tab="portfolio">Portfolio</button>
+                  <button class="obs__tab" type="button" role="tab" id="obs-tab-constituents" aria-controls="obs-panel-constituents" aria-selected="false" data-obs-tab="constituents">Constituents</button>
+                  <button class="obs__tab" type="button" role="tab" id="obs-tab-hedge" aria-controls="obs-panel-hedge" aria-selected="false" data-obs-tab="hedge">Hedge</button>
+                  <button class="obs__tab" type="button" role="tab" id="obs-tab-fx" aria-controls="obs-panel-fx" aria-selected="false" data-obs-tab="fx">FX Rates</button>
                 </div>
 
-                <div class="obs__panel" data-obs-panel="portfolio">
+                <div class="obs__panel" id="obs-panel-portfolio" role="tabpanel" aria-labelledby="obs-tab-portfolio" tabindex="0" data-obs-panel="portfolio">
                   <div class="obs__stats">
                     <div class="obs__stat"><span class="obs__stat-n">87</span><span class="obs__stat-l">Constituents</span></div>
                     <div class="obs__stat"><span class="obs__stat-n">USD</span><span class="obs__stat-l">Base currency</span></div>
@@ -479,7 +479,7 @@
                   </div>
                 </div>
 
-                <div class="obs__panel" data-obs-panel="constituents" hidden>
+                <div class="obs__panel" id="obs-panel-constituents" role="tabpanel" aria-labelledby="obs-tab-constituents" tabindex="0" data-obs-panel="constituents" hidden>
                   <table>
                     <thead><tr><th>Constituent</th><th>Weight</th><th>Sector</th></tr></thead>
                     <tbody>
@@ -492,7 +492,7 @@
                   </table>
                 </div>
 
-                <div class="obs__panel" data-obs-panel="hedge" hidden>
+                <div class="obs__panel" id="obs-panel-hedge" role="tabpanel" aria-labelledby="obs-tab-hedge" tabindex="0" data-obs-panel="hedge" hidden>
                   <table>
                     <thead><tr><th>Exposure</th><th>Hedge ratio</th><th>Instrument</th></tr></thead>
                     <tbody>
@@ -503,7 +503,7 @@
                   </table>
                 </div>
 
-                <div class="obs__panel" data-obs-panel="fx" hidden>
+                <div class="obs__panel" id="obs-panel-fx" role="tabpanel" aria-labelledby="obs-tab-fx" tabindex="0" data-obs-panel="fx" hidden>
                   <table>
                     <thead><tr><th>Pair</th><th>Rate</th><th>As of</th></tr></thead>
                     <tbody>
