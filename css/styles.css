@@ -507,6 +507,10 @@ a.media--app__crop:focus-visible { outline-offset: -3px; }  /* keep the ring ins
 
 .obs__tabs { background: var(--app-panel); display: flex; gap: .25rem; padding: .5rem .6rem 0; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
 .obs__tabs::-webkit-scrollbar { display: none; }
+/* On phones the last tab sits past the edge; fade it so the strip reads as scrollable. */
+@media (max-width: 520px) {
+  .obs__tabs { padding-right: 2rem; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); }
+}
 .obs__tab {
   font-family: inherit; font-size: .84rem; font-weight: 500; cursor: pointer; white-space: nowrap;
   padding: .55rem .8rem; border: 0; background: transparent; color: var(--muted);
