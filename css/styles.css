@@ -320,7 +320,7 @@ h1, h2, h3, h4 {
 .tilt-card__inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .tilt-card__hint {
   position: absolute; inset: auto 0 -1.6rem 0; text-align: center;
-  font-family: var(--mono); font-size: .7rem; letter-spacing: .06em; color: var(--faint);
+  font-family: var(--mono); font-size: .7rem; letter-spacing: .06em; color: var(--muted);
   opacity: 0; transition: opacity .3s ease;
 }
 .tilt-card:hover .tilt-card__hint { opacity: 1; }
@@ -489,7 +489,7 @@ a.media--app__crop:focus-visible { outline-offset: -3px; }  /* keep the ring ins
   gap: .75rem; padding: .9rem 1rem; border-bottom: 1px solid var(--line);
 }
 .obs__portfolio { display: flex; flex-direction: column; gap: .1rem; min-width: 0; }
-.obs__label { font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: var(--faint); }
+.obs__label { font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .obs__name { font-weight: 600; font-size: .98rem; color: var(--ink); }
 .obs__actions { display: flex; gap: .5rem; flex: none; }
 
@@ -525,12 +525,12 @@ a.media--app__crop:focus-visible { outline-offset: -3px; }  /* keep the ring ins
 .obs__panel th, .obs__panel td { text-align: left; padding: .55rem .75rem; }
 .obs__panel thead th {
   font-size: .7rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase;
-  color: var(--faint); border-bottom: 1px solid var(--line);
+  color: var(--muted); border-bottom: 1px solid var(--line);
 }
 .obs__panel tbody tr + tr td { border-top: 1px solid var(--line); }
 .obs__panel tbody td:first-child { color: var(--ink-2); }
 .obs__panel tbody td:not(:first-child) { color: var(--muted); }
-.obs__more-row td { color: var(--faint); font-style: italic; }
+.obs__more-row td { color: var(--muted); font-style: italic; }
 
 .obs__caption { font-size: .8rem; color: var(--muted); margin: .75rem 0 0; max-width: 60ch; }
 
