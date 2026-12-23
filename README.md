@@ -4,9 +4,14 @@ Yun-Chung (Eric) Liu's personal site. Plain HTML/CSS/JS; pushing to `main` deplo
 
 In progress: adding sensor projects to the site.
 
+## Run locally
+
 ```bash
-python3 -m http.server 8000   # http://localhost:8000
+python3 -m http.server 8000   # then open http://localhost:8000
 ```
+
+## Files
+
 
 | Path | Contents |
 | --- | --- |
