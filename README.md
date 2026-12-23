@@ -23,9 +23,9 @@ python3 -m http.server 8000   # then open http://localhost:8000
 
 ## Accessibility
 
-Keep these when editing:
+Rules to keep when editing:
 
-- Text colors reach 4.5:1 contrast in both themes. `--faint` is for decoration only (dots, illustration fills), never text.
-- Each `<section>` points at its heading with `aria-labelledby`, so screen readers list it as a landmark.
-- Tabbed demos use `role="tab"` with arrow-key, Home and End support; only the selected tab is in the Tab order.
-- Check new layouts at 375 px wide and at 200% zoom for sideways scrolling.
+- **Contrast:** text reaches 4.5:1 in light and dark mode. `--faint` is for decoration (dots, illustration fills), never text.
+- **Landmarks:** each `<section>` names itself after its heading with `aria-labelledby`.
+- **Tabs:** tabbed demos use `role="tab"` and respond to the arrow keys, Home and End. Only the selected tab is in the Tab order.
+- **Layout:** no sideways scrolling at 375 px wide or at 200% zoom.
